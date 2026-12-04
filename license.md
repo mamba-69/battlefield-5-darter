@@ -189,4 +189,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Battlefield V · Updated 2026-12-03 · Shared under the MIT License*
+*Battlefield V · Updated 2026-12-04 · Shared under the MIT License*
