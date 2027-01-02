@@ -189,7 +189,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Battlefield V · Updated 2027-01-01 · Shared under the MIT License*
+*Battlefield V · Updated 2027-01-02 · Shared under the MIT License*
 
 
-Updated 2027-01-01.
+Updated 2027-01-02.
